@@ -9,11 +9,11 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    container:
-      image: python:3.11-slim
     strategy:
       matrix:
         python-version: ["3.8", "3.11", "3.13"]
+    container:
+      image: python:${{ matrix.python-version }}-slim
 
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +22,8 @@ jobs:
         run: pip install pytest
 
       - name: Syntax check
-        run: python -m py_compile $(find . -name '*.py' -not -path './.git/*')
+        run: |
+          find . -name '*.py' -not -path './.git/*' -exec python -m py_compile {} +
 
       - name: Run tests
         run: python -m pytest tests/ -v
