@@ -25,7 +25,7 @@ QDRANT_COLLECTION = os.environ.get("DIALOGUE_MEMORY_COLLECTION", "dialogue_memor
 QDRANT_VECTOR_DIM = int(os.environ.get("DIALOGUE_MEMORY_VECTOR_DIM", "768"))
 
 # Ollama embedding
-OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11435")
 EMBED_MODEL = os.environ.get("DIALOGUE_MEMORY_EMBED_MODEL", "nomic-embed-text")
 
 # Obsidian vault for daily archives
