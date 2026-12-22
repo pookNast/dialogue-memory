@@ -135,4 +135,4 @@ sqlite3 ~/.claude/dialogue_memory.db \
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + No Claude) - see [LICENSE](LICENSE).

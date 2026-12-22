@@ -7,7 +7,7 @@ name = "dialogue-memory"
 version = "0.1.0"
 description = "Capture, store, and search dialogue memory for AI agents"
 requires-python = ">=3.8"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 
 [project.optional-dependencies]
 embed = ["httpx"]
